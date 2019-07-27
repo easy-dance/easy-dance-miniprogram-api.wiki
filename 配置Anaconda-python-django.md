@@ -13,7 +13,9 @@
 *P.S. 使用conda来下载相关的库时，速度会比较慢，过去常常采用修改其包管理镜像为国内源的方法（比如清华tuna镜像、中科大镜像等等），后来貌似国内一些高校镜像源不支持anaconda的源了…如果大家能翻墙下的话也许速度会快一些。*
 
 ## 在Anaconda下管理环境以及安装django
-下载好后，我们可以进入anaconda prompt下使用它。在base的环境下应该就已经有python3.7了，然后我们可以用
+下载好后，我们可以进入anaconda prompt下使用它。这时，在base的环境下自带有python3.7了，我们可以在base下安装Django（也可以新建一个env来安装）。
+
+用然后我们可以用
 
 >conda install -c anaconda django 
 
